@@ -1,0 +1,6 @@
+{
+  "name": "AI Video Dubber - Ultimate Edition",
+  "description": "A professional desktop-grade audio and video editing suite with state-of-the-art AI dubbing, subtitle translation, and timeline workspace controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
